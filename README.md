@@ -4,7 +4,9 @@
 
 ## English
 
-Hermes Excel puts a chat panel in desktop Excel for Windows. Connect it to your existing Hermes installation and ask it to read cells or make changes in the open workbook. Hermes can run on the same PC or on a remote server you already have access to.
+Hermes Excel - Your agent right in the Excel sidebar. Get quick help with whatever you’re working on in the open workbook. Hermes works alongside you.
+
+You’ll need an existing Hermes installation. It can run locally or on a server.
 
 **[Download the Windows beta and read the setup instructions](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#english)**
 
@@ -16,7 +18,9 @@ This is an independent community project. The installer is unsigned and distribu
 
 ## Русский
 
-Hermes Excel добавляет чат в настольный Excel для Windows. Подключите уже работающий Hermes, чтобы читать ячейки и вносить изменения в открытую книгу прямо из панели. Hermes может работать на том же ПК или на удалённом сервере, к которому у вас уже есть доступ.
+Hermes Excel - Ваш агент прямо в боковой панели Excel. Оперативная помощь с любыми вопросами в открытой сейчас книге. Работает вместе с Вами.
+
+Для работы нужен уже установленный гермес. Локально или на сервере - не важно.
 
 **[Скачать Windows-бету и открыть инструкцию по установке](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#русский)**
 
