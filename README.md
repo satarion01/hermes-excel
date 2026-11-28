@@ -8,7 +8,7 @@ Hermes Excel - Your agent right in the Excel sidebar. Get quick help with whatev
 
 You’ll need an existing Hermes installation. It can run locally or on a server.
 
-**[Download the Windows beta and read the setup instructions](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#english)**
+**[Download the Windows beta](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#english)**
 
 Start with a copy of a workbook: ask Hermes to read `A1`, enter a test value in `B2`, then save and reopen the copy. This flow was tested with local Hermes on Excel LTSC 2024. Other Excel versions may behave differently.
 
@@ -22,7 +22,7 @@ Hermes Excel - Ваш агент прямо в боковой панели Excel
 
 Для работы нужен уже установленный гермес. Локально или на сервере - не важно.
 
-**[Скачать Windows-бету и открыть инструкцию по установке](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#русский)**
+**[Скачать Windows-бету](https://github.com/satarion01/hermes-excel/releases/tag/beta-20261128#русский)**
 
 Начните с копии книги: попросите Hermes прочитать `A1` и записать тестовое значение в `B2`, затем сохраните и снова откройте копию. Этот сценарий проверен с локальным Hermes в Excel LTSC 2024. В других версиях Excel поведение может отличаться.
 
